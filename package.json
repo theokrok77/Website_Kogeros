@@ -1,0 +1,24 @@
+{
+  "name": "website_kogeros",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready full-stack booking website for a seaside apartment rental business in Corfu, Greece.",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:frontend": "npm --workspace @kogeros/frontend run dev",
+    "dev:backend": "npm --workspace @kogeros/backend run dev",
+    "build": "npm --workspace @kogeros/frontend run build",
+    "lint": "npm --workspace @kogeros/frontend run lint",
+    "test": "npm --workspace @kogeros/backend run test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theokrok77/Website_Kogeros.git"
+  },
+  "license": "MIT"
+}
